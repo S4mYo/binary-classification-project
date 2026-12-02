@@ -1,0 +1,217 @@
+pclass,survived,name,sex,age,sibsp,parch,ticket,fare,cabin,embarked
+1,1,"Cardeza, Mrs. James Warburton Martinez (Charlotte Wardle Drake)",1,58.0,0,1,PC 17755,512.3292,B51 B53 B55,C
+1,1,"Spedden, Mr. Frederic Oakley",0,45.0,1,1,16966,134.5,E34,C
+1,1,"Calderhead, Mr. Edward Pennington",0,42.0,0,0,PC 17476,26.2875,E24,S
+1,1,"Gracie, Col. Archibald IV",0,53.0,0,0,113780,28.5,C51,C
+1,1,"Simonius-Blumer, Col. Oberst Alfons",0,56.0,0,0,13213,35.5,A26,C
+1,1,"Cardeza, Mr. Thomas Drake Martinez",0,36.0,0,1,PC 17755,512.3292,B51 B53 B55,C
+1,1,"Francatelli, Miss. Laura Mabel",1,30.0,0,0,PC 17485,56.9292,E36,C
+1,1,"Ostby, Miss. Helene Ragnhild",1,22.0,0,1,113509,61.9792,B36,C
+2,1,"Brown, Miss. Amelia 'Mildred'",1,24.0,0,0,248733,13.0,F33,S
+2,1,"Becker, Miss. Ruth Elizabeth",1,12.0,2,1,230136,39.0,F4,S
+1,0,"Ovies y Rodriguez, Mr. Servando",0,28.5,0,0,PC 17562,27.7208,D43,C
+1,1,"Peuchen, Major. Arthur Godfrey",0,52.0,0,0,113786,30.5,C104,S
+1,1,"Anderson, Mr. Harry",0,48.0,0,0,19952,26.55,E12,S
+1,0,"Fortune, Mr. Charles Alexander",0,19.0,3,2,19950,263.0,C23 C25 C27,S
+1,1,"Smith, Mrs. Lucien Philip (Mary Eloise Hughes)",1,18.0,1,0,13695,60.0,C31,S
+2,1,"Becker, Mrs. Allen Oliver (Nellie E Baumgardner)",1,36.0,0,3,230136,39.0,F4,S
+1,1,"Ryerson, Mrs. Arthur Larned (Emily Maria Borie)",1,48.0,1,3,PC 17608,262.375,B57 B59 B63 B66,C
+2,1,"Nye, Mrs. (Elizabeth Ramell)",1,29.0,0,0,C.A. 29395,10.5,F33,S
+1,0,"Beattie, Mr. Thomson",0,36.0,0,0,13050,75.2417,C6,C
+1,0,"Walker, Mr. William Anderson",0,47.0,0,0,36967,34.0208,D46,S
+1,0,"Ross, Mr. John Hugo",0,36.0,0,0,13049,40.125,A10,C
+1,1,"Eustis, Miss. Elizabeth Mussey",1,54.0,1,0,36947,78.2667,D20,C
+1,0,"White, Mr. Richard Frasar",0,21.0,0,1,35281,77.2875,D26,S
+2,0,"Nesson, Mr. Israel",0,26.0,0,0,244368,13.0,F2,S
+2,0,"Swane, Mr. George",0,18.5,0,0,248734,13.0,F,S
+1,0,"Widener, Mr. George Dunton",0,50.0,1,1,113503,211.5,C80,C
+1,1,"Crosby, Mrs. Edward Gifford (Catherine Elizabeth Halstead)",1,64.0,1,1,112901,26.55,B26,S
+1,1,"Blank, Mr. Henry",0,40.0,0,0,112277,31.0,A31,C
+1,1,"Stahelin-Maeglin, Dr. Max",0,32.0,0,0,13214,30.5,B50,C
+1,1,"Daly, Mr. Peter Denis",0,51.0,0,0,113055,26.55,E17,S
+1,1,"Harder, Mr. George Achilles",0,25.0,1,0,11765,55.4417,E50,C
+1,0,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",1,25.0,1,2,113781,151.55,C22 C26,S
+1,0,"Borebank, Mr. John James",0,42.0,0,0,110489,26.55,D22,S
+1,1,"Dodge, Dr. Washington",0,53.0,1,1,33638,81.8583,A34,S
+1,1,"Young, Miss. Marie Grice",1,36.0,0,0,PC 17760,135.6333,C32,C
+1,1,"Spedden, Master. Robert Douglas",0,6.0,0,2,16966,134.5,E34,C
+1,0,"Cumings, Mr. John Bradley",0,39.0,1,0,PC 17599,71.2833,C85,C
+1,0,"Julian, Mr. Henry Forbes",0,50.0,0,0,113044,26.0,E60,S
+1,1,"Wilson, Miss. Helen Alice",1,31.0,0,0,16966,134.5,E39 E41,C
+1,0,"Goldschmidt, Mr. George B",0,71.0,0,0,PC 17754,34.6542,A5,C
+2,0,"Mack, Mrs. (Mary)",1,57.0,0,0,S.O./P.P. 3,10.5,E77,S
+1,1,"Duff Gordon, Sir. Cosmo Edmund ('Mr Morgan')",0,49.0,1,0,PC 17485,56.9292,A20,C
+1,1,"Schabert, Mrs. Paul (Emma Mock)",1,35.0,1,0,13236,57.75,C28,C
+1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",1,19.0,1,0,11967,91.0792,B49,C
+1,0,"Ryerson, Mr. Arthur Larned",0,61.0,1,3,PC 17608,262.375,B57 B59 B63 B66,C
+1,0,"Head, Mr. Christopher",0,42.0,0,0,113038,42.5,B11,S
+1,0,"Davidson, Mr. Thornton",0,31.0,1,0,F.C. 12750,52.0,B71,S
+1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",1,18.0,1,0,PC 17757,227.525,C62 C64,C
+1,1,"Burns, Miss. Elizabeth Margaret",1,41.0,0,0,16966,134.5,E40,C
+1,1,"Douglas, Mrs. Walter Donald (Mahala Dutton)",1,48.0,1,0,PC 17761,106.425,C86,C
+1,0,"Natsch, Mr. Charles H",0,37.0,0,1,PC 17596,29.7,C118,C
+1,1,"Ismay, Mr. Joseph Bruce",0,49.0,0,0,112058,0.0,B52 B54 B56,S
+1,0,"Cavendish, Mr. Tyrell William",0,36.0,1,0,19877,78.85,C46,S
+1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",1,53.0,2,0,11769,51.4792,C101,S
+1,1,"Widener, Mrs. George Dunton (Eleanor Elkins)",1,50.0,1,1,113503,211.5,C80,C
+2,1,"Lemore, Mrs. (Amelia Milley)",1,34.0,0,0,C.A. 34260,10.5,F33,S
+1,0,"Allison, Miss. Helen Loraine",1,2.0,1,2,113781,151.55,C22 C26,S
+1,1,"Stengel, Mrs. Charles Emil Henry (Annie May Morris)",1,43.0,1,0,11778,55.4417,C116,C
+1,1,"Allen, Miss. Elisabeth Walton",1,29.0,0,0,24160,211.3375,B5,S
+3,1,"Moor, Master. Meier",0,6.0,0,1,392096,12.475,E121,S
+1,1,"Pears, Mrs. Thomas (Edith Wearne)",1,22.0,1,0,113776,66.6,C2,S
+1,1,"Snyder, Mr. John Pillsbury",0,24.0,1,0,21228,82.2667,B45,S
+2,1,"Webber, Miss. Susan",1,32.5,0,0,27267,13.0,E101,S
+1,0,"Dulles, Mr. William Crothers",0,39.0,0,0,PC 17580,29.7,A18,C
+1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",1,44.0,0,1,111361,57.9792,B18,C
+1,1,"Dick, Mr. Albert Adrian",0,31.0,1,0,17474,57.0,B20,S
+1,1,"Taylor, Mr. Elmer Zebley",0,48.0,1,0,19996,52.0,C126,S
+1,1,"Crosby, Miss. Harriet R",1,36.0,0,2,WE/P 5735,71.0,B22,S
+1,1,"Geiger, Miss. Amalie",1,35.0,0,0,113503,211.5,C130,C
+1,1,"Aubart, Mme. Leontine Pauline",1,24.0,0,0,PC 17477,69.3,B35,C
+1,1,"Carter, Miss. Lucile Polk",1,14.0,1,2,113760,120.0,B96 B98,S
+1,1,"Hippach, Miss. Jean Gertrude",1,16.0,0,1,111361,57.9792,B18,C
+1,1,"Bowerman, Miss. Elsie Edith",1,22.0,0,1,113505,55.0,E33,S
+1,1,"Bonnell, Miss. Elizabeth",1,58.0,0,0,113783,26.55,C103,S
+1,1,"Harder, Mrs. George Achilles (Dorothy Annan)",1,25.0,1,0,11765,55.4417,E50,C
+1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",1,35.0,1,0,113803,53.1,C123,S
+1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",1,35.0,1,0,36973,83.475,C83,S
+1,0,"Andrews, Mr. Thomas Jr",0,39.0,0,0,112050,0.0,A36,S
+1,1,"Beckwith, Mr. Richard Leonard",0,37.0,1,1,11751,52.5542,D35,S
+1,0,"Van der hoef, Mr. Wyckoff",0,61.0,0,0,111240,33.5,B19,S
+2,1,"Troutt, Miss. Edwina Celia 'Winnie'",1,27.0,0,0,34218,10.5,E101,S
+1,1,"Brown, Mrs. John Murray (Caroline Lane Lamson)",1,59.0,2,0,11769,51.4792,C101,S
+1,1,"Fortune, Miss. Ethel Flora",1,28.0,3,2,19950,263.0,C23 C25 C27,S
+1,1,"Endres, Miss. Caroline Louise",1,38.0,0,0,PC 17757,227.525,C45,C
+1,0,"Millet, Mr. Francis Davis",0,65.0,0,0,13509,26.55,E38,S
+1,1,"Flynn, Mr. John Irwin ('Irving')",0,36.0,0,0,PC 17474,26.3875,E25,S
+1,1,"Bucknell, Mrs. William Robert (Emma Eliza Ward)",1,60.0,0,0,11813,76.2917,D15,C
+3,0,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",1,29.0,1,1,347054,10.4625,G6,S
+1,1,"Ryerson, Master. John Borie",0,13.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C
+1,1,"Bonnell, Miss. Caroline",1,30.0,0,0,36928,164.8667,C7,S
+1,1,"Tucker, Mr. Gilbert Milligan Jr",0,31.0,0,0,2543,28.5375,C53,C
+2,1,"Navratil, Master. Edmond Roger",0,2.0,1,1,230080,26.0,F2,S
+2,0,"Navratil, Mr. Michel ('Louis M Hoffman')",0,36.5,0,2,230080,26.0,F2,S
+1,0,"Roebling, Mr. Washington Augustus II",0,31.0,0,0,PC 17590,50.4958,A24,S
+1,1,"Wick, Miss. Mary Natalie",1,31.0,0,2,36928,164.8667,C7,S
+3,1,"Pickard, Mr. Berk (Berk Trembisky)",0,32.0,0,0,SOTON/O.Q. 392078,8.05,E10,S
+1,0,"Baxter, Mr. Quigg Edmond",0,24.0,0,1,PC 17558,247.5208,B58 B60,C
+1,0,"Marvin, Mr. Daniel Warner",0,19.0,1,0,113773,53.1,D30,S
+1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",1,60.0,1,0,110813,75.25,D37,C
+1,1,"Fortune, Mrs. Mark (Mary McDougald)",1,60.0,1,4,19950,263.0,C23 C25 C27,S
+1,1,"Behr, Mr. Karl Howell",0,26.0,0,0,111369,30.0,C148,C
+3,1,"Sandstrom, Miss. Beatrice Irene",1,1.0,1,1,PP 9549,16.7,G6,S
+1,0,"Foreman, Mr. Benjamin Laventall",0,30.0,0,0,113051,27.75,C111,C
+1,1,"Douglas, Mrs. Frederick Charles (Mary Helene Baxter)",1,27.0,1,1,PC 17558,247.5208,B58 B60,C
+2,1,"Beesley, Mr. Lawrence",0,34.0,0,0,248698,13.0,D56,S
+1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",1,44.0,0,0,PC 17610,27.7208,B4,C
+1,1,"Ryerson, Miss. Emily Borie",1,18.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C
+1,0,"Porter, Mr. Walter Chamberlain",0,47.0,0,0,110465,52.0,C110,S
+1,1,"Silverthorne, Mr. Spencer Victor",0,35.0,0,0,PC 17475,26.2875,E24,S
+1,1,"Leader, Dr. Alice (Farnham)",1,49.0,0,0,17465,25.9292,D17,S
+1,0,"Brandeis, Mr. Emil",0,48.0,0,0,PC 17591,50.4958,B10,C
+1,1,"Chaffee, Mrs. Herbert Fuller (Carrie Constance Toogood)",1,47.0,1,0,W.E.P. 5734,61.175,E31,S
+1,1,"Barkworth, Mr. Algernon Henry Wilson",0,80.0,0,0,27042,30.0,A23,S
+1,1,"Compton, Miss. Sara Rebecca",1,39.0,1,1,PC 17756,83.1583,E49,C
+1,1,"Earnshaw, Mrs. Boulton (Olive Potter)",1,23.0,0,1,11767,83.1583,C54,C
+1,0,"Straus, Mr. Isidor",0,67.0,1,0,PC 17483,221.7792,C55 C57,S
+1,1,"Carter, Mrs. William Ernest (Lucile Polk)",1,36.0,1,2,113760,120.0,B96 B98,S
+1,0,"Evans, Miss. Edith Corse",1,36.0,0,0,PC 17531,31.6792,A29,C
+1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",1,49.0,1,0,PC 17572,76.7292,D33,C
+1,1,"Dodge, Mrs. Washington (Ruth Vidaver)",1,54.0,1,1,33638,81.8583,A34,S
+1,0,"Compton, Mr. Alexander Taylor Jr",0,37.0,1,1,PC 17756,83.1583,E52,C
+1,1,"Newell, Miss. Madeleine",1,31.0,1,0,35273,113.275,D36,C
+3,0,"Strom, Miss. Telma Matilda",1,2.0,0,1,347054,10.4625,G6,S
+1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",1,48.0,0,0,17466,25.9292,D17,S
+2,1,"Ball, Mrs. (Ada E Hall)",1,36.0,0,0,28551,13.0,D,S
+1,0,"Harris, Mr. Henry Birkhardt",0,45.0,1,0,36973,83.475,C83,S
+1,0,"Maguire, Mr. John Edward",0,30.0,0,0,110469,26.0,C106,S
+1,0,"Taussig, Mr. Emil",0,52.0,1,1,110413,79.65,E67,S
+1,1,"Hoyt, Mr. Frederick Maxfield",0,38.0,1,0,19943,90.0,C93,S
+1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",1,39.0,1,1,17421,110.8833,C68,C
+1,1,"Ryerson, Miss. Susan Parker 'Suzette'",1,21.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C
+1,0,"Crosby, Capt. Edward Gifford",0,70.0,1,1,WE/P 5735,71.0,B22,S
+1,1,"Davidson, Mrs. Thornton (Orian Hays)",1,27.0,1,2,F.C. 12750,52.0,B71,S
+1,1,"Fortune, Miss. Mabel Helen",1,23.0,3,2,19950,263.0,C23 C25 C27,S
+1,1,"Sagesser, Mlle. Emma",1,24.0,0,0,PC 17477,69.3,B35,C
+1,1,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",1,50.0,0,1,PC 17558,247.5208,B58 B60,C
+1,0,"Widener, Mr. Harry Elkins",0,27.0,0,2,113503,211.5,C82,C
+1,1,"Mayne, Mlle. Berthe Antonine ('Mrs de Villiers')",1,24.0,0,0,PC 17482,49.5042,C90,C
+1,0,"Astor, Col. John Jacob",0,47.0,1,0,PC 17757,227.525,C62 C64,C
+1,1,"Compton, Mrs. Alexander Taylor (Mary Eliza Ingersoll)",1,64.0,0,2,PC 17756,83.1583,E45,C
+1,0,"Allison, Mr. Hudson Joshua Creighton",0,30.0,1,2,113781,151.55,C22 C26,S
+3,0,"Soholt, Mr. Peter Andreas Lauritz Andersen",0,19.0,0,0,348124,7.65,F G73,S
+1,1,"Perreault, Miss. Anne",1,30.0,0,0,12749,93.5,B73,S
+1,1,"Taussig, Miss. Ruth",1,18.0,0,2,110413,79.65,E68,S
+1,0,"Sutton, Mr. Frederick",0,61.0,0,0,36963,32.3208,D50,S
+1,0,"McCaffry, Mr. Thomas Francis",0,46.0,0,0,13050,75.2417,C6,C
+1,0,"Stead, Mr. William Thomas",0,62.0,0,0,113514,26.55,C87,S
+1,1,"Stengel, Mr. Charles Emil Henry",0,54.0,1,0,11778,55.4417,C116,C
+1,1,"Greenfield, Mrs. Leo David (Blanche Strouse)",1,45.0,0,1,PC 17759,63.3583,D10 D12,C
+1,1,"Bissette, Miss. Amelia",1,35.0,0,0,PC 17760,135.6333,C99,S
+1,0,"Futrelle, Mr. Jacques Heath",0,37.0,1,0,113803,53.1,C123,S
+1,0,"Keeping, Mr. Edwin",0,32.5,0,0,113503,211.5,C132,C
+1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",1,56.0,0,1,11767,83.1583,C50,C
+1,1,"Fortune, Miss. Alice Elizabeth",1,24.0,3,2,19950,263.0,C23 C25 C27,S
+2,1,"Navratil, Master. Michel M",0,3.0,1,1,230080,26.0,F2,S
+1,0,"Fortune, Mr. Mark",0,64.0,1,4,19950,263.0,C23 C25 C27,S
+1,1,"Allison, Master. Hudson Trevor",0,0.9167,1,2,113781,151.55,C22 C26,S
+1,0,"Harrison, Mr. William",0,40.0,0,0,112059,0.0,B94,S
+1,0,"Clark, Mr. Walter Miller",0,27.0,1,0,13508,136.7792,C89,C
+1,1,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",1,40.0,1,1,16966,134.5,E34,C
+1,1,"Newsom, Miss. Helen Monypeny",1,19.0,0,2,11752,26.2833,D47,S
+1,0,"Blackwell, Mr. Stephen Weart",0,45.0,0,0,113784,35.5,T,S
+1,0,"Partner, Mr. Austen",0,45.5,0,0,113043,28.5,C124,S
+1,1,"Goldenberg, Mr. Samuel L",0,49.0,1,0,17453,89.1042,C92,C
+2,0,"Levy, Mr. Rene Jacques",0,36.0,0,0,SC/Paris 2163,12.875,D,C
+1,0,"Pears, Mr. Thomas Clinton",0,29.0,1,0,113776,66.6,C2,S
+2,1,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",1,23.0,0,0,SC/AH Basle 541,13.7917,D,C
+1,0,"Penasco y Castellana, Mr. Victor de Satode",0,18.0,1,0,PC 17758,108.9,C65,C
+1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",1,33.0,1,0,113806,53.1,E8,S
+1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",1,47.0,1,1,11751,52.5542,D35,S
+1,1,"Chevre, Mr. Paul Romaine",0,45.0,0,0,PC 17594,29.7,A9,C
+1,1,"Carter, Mr. William Ernest",0,36.0,1,2,113760,120.0,B96 B98,S
+1,1,"Hogeboom, Mrs. John C (Anna Andrews)",1,51.0,1,0,13502,77.9583,D11,S
+1,1,"Cornell, Mrs. Robert Clifford (Malvina Helen Lamson)",1,55.0,2,0,11770,25.7,C101,S
+2,1,"Cook, Mrs. (Selena Rogers)",1,22.0,0,0,W./C. 14266,10.5,F33,S
+1,1,"Maioni, Miss. Roberta",1,16.0,0,0,110152,86.5,B79,S
+1,0,"Silvey, Mr. William Baird",0,50.0,1,0,13507,55.9,E44,S
+1,0,"Payne, Mr. Vivian Ponsonby",0,23.0,0,0,12749,93.5,B24,S
+1,1,"Graham, Mrs. William Thompson (Edith Junkins)",1,58.0,0,1,PC 17582,153.4625,C125,S
+2,1,"Becker, Miss. Marion Louise",1,4.0,2,1,230136,39.0,F4,S
+1,1,"Andrews, Miss. Kornelia Theodosia",1,63.0,1,0,13502,77.9583,D7,S
+1,1,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",1,52.0,1,1,12749,93.5,B69,S
+1,1,"Newell, Miss. Marjorie",1,23.0,1,0,35273,113.275,D36,C
+1,1,"Marvin, Mrs. Daniel Warner (Mary Graham Carmichael Farquarson)",1,18.0,1,0,113773,53.1,D30,S
+1,0,"Hipkins, Mr. William Edward",0,55.0,0,0,680,50.0,C39,S
+1,0,"Gee, Mr. Arthur H",0,47.0,0,0,111320,38.5,E63,S
+3,1,"Sandstrom, Miss. Marguerite Rut",1,4.0,1,1,PP 9549,16.7,G6,S
+1,1,"Thayer, Mr. John Borland Jr",0,17.0,0,2,17421,110.8833,C70,C
+1,0,"Colley, Mr. Edward Pomeroy",0,47.0,0,0,5727,25.5875,E58,S
+1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",1,35.0,1,0,19943,90.0,C93,S
+1,0,"Long, Mr. Milton Clyde",0,29.0,0,0,113501,30.0,D6,S
+1,1,"Frolicher, Miss. Hedwig Margaritha",1,22.0,0,2,13568,49.5,B39,C
+1,1,"Kimball, Mr. Edwin Nelson Jr",0,42.0,1,0,11753,52.5542,D19,S
+1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",1,38.0,1,0,PC 17599,71.2833,C85,C
+1,0,"Warren, Mr. Frank Manley",0,64.0,1,0,110813,75.25,D37,C
+1,0,"Brady, Mr. John Bertram",0,41.0,0,0,113054,30.5,A21,S
+1,0,"McCarthy, Mr. Timothy J",0,54.0,0,0,17463,51.8625,E46,S
+1,1,"Minahan, Miss. Daisy E",1,33.0,1,0,19928,90.0,C78,Q
+1,1,"Dodge, Master. Washington",0,4.0,0,2,33638,81.8583,A34,S
+1,1,"Lines, Miss. Mary Conover",1,16.0,0,1,PC 17592,39.4,D28,S
+1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",1,43.0,0,1,24160,211.3375,B3,S
+1,1,"White, Mrs. John Stuart (Ella Holmes)",1,55.0,0,0,PC 17760,135.6333,C32,C
+1,0,"Graham, Mr. George Edward",0,38.0,0,1,PC 17582,153.4625,C91,S
+1,1,"Kimball, Mrs. Edwin Nelson Jr (Gertrude Parsons)",1,45.0,1,0,11753,52.5542,D19,S
+3,1,"Abelseth, Mr. Olaus Jorgensen",0,25.0,0,0,348122,7.65,F G63,S
+1,1,"Cherry, Miss. Gladys",1,30.0,0,0,110152,86.5,B77,S
+1,1,"Greenfield, Mr. William Bertram",0,23.0,0,1,PC 17759,63.3583,D10 D12,C
+1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",1,33.0,0,0,110152,86.5,B77,S
+1,1,"Sloper, Mr. William Thompson",0,28.0,0,0,113788,35.5,A6,S
+1,1,"Snyder, Mrs. John Pillsbury (Nelle Stevenson)",1,23.0,1,0,21228,82.2667,B45,S
+1,1,"Mock, Mr. Philipp Edmund",0,30.0,1,0,13236,57.75,C78,C
+1,1,"Lurette, Miss. Elise",1,58.0,0,0,PC 17569,146.5208,B80,C
+1,0,"Smith, Mr. James Clinch",0,56.0,0,0,17764,30.6958,A7,C
+1,1,"Minahan, Mrs. William Edward (Lillian E Thorpe)",1,37.0,1,0,19928,90.0,C78,Q
+1,1,"Hassab, Mr. Hammad",0,27.0,0,0,PC 17572,76.7292,D49,C
+3,1,"Moor, Mrs. (Beila)",1,27.0,0,1,392096,12.475,E121,S
